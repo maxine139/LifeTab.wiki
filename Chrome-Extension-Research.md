@@ -20,5 +20,5 @@
 	
 [Chrome APIs](https://developer.chrome.com/apps/api_index)
 
-
+[Creating a Chrome Extension to Replace New Tab Page](https://medium.com/@ryanfarney/creating-a-chrome-extension-that-will-open-in-a-new-tab-bc06b7eb54aa)
 > Written with [StackEdit](https://stackedit.io/).
